@@ -94,9 +94,7 @@
 1. (1) 写出 PageRank 的迭代方程；(2) Google PageRank 解决了哪两个问题？哪个影响迭代收敛？(3) PageRank 与 SimRank 有什么联系与区别？
 2. HMM：(1) 证明词性标注的最优标注序列满足
 
-   ```math
-   T_{\max}=\arg\min_T\sum_{i=1}^{n}\big[-\ln P(w_i\mid t_i)-\ln P(t_i\mid t_{i-1})\big]
-   ```
+   $$T_{\max}=\arg\min_T\sum_{i=1}^{n}\big[-\ln P(w_i\mid t_i)-\ln P(t_i\mid t_{i-1})\big]$$
 
    其中 $`W=w_1\cdots w_n`$ 是词序列，$`T=t_1\cdots t_n`$ 是标注序列；(2) 在实际中，$`p(w_i\mid t_i)`$ 怎样计算？
 3. CNN 在自然语言处理中的应用：画出网络结构图（包括输入层、嵌入层、卷积层、池化层、全连接层）。
@@ -112,9 +110,7 @@
 
 1. HMM：(1) 证明词性标注的最优标注序列满足
 
-   ```math
-   T_{\max}=\arg\min_T\sum_{i=1}^{n}\big[-\ln P(w_i\mid t_i)-\ln P(t_i\mid t_{i-1})\big]
-   ```
+   $$T_{\max}=\arg\min_T\sum_{i=1}^{n}\big[-\ln P(w_i\mid t_i)-\ln P(t_i\mid t_{i-1})\big]$$
 
    其中 $`W=w_1\cdots w_n`$ 是词序列，$`T=t_1\cdots t_n`$ 是标注序列；(2) 在实际中，$`p(w_i\mid t_i)`$ 怎样计算？
 2. TransE：写出打分函数和损失函数。
